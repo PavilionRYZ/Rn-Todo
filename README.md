@@ -1,50 +1,159 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+---
 
-## Get started
+# 📱 React Native Todo App (Expo + Convex)
 
-1. Install dependencies
+A simple and powerful **Todo App** built using **React Native**, **Expo**, and **Convex** as the backend database.
+This app allows users to **create, manage, and store todos in real-time** with a clean UI and smooth user experience.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## 🚀 Features
 
-   ```bash
-   npx expo start
-   ```
+✔ Add todos
+✔ View todos in real-time
+✔ Dark & light theme support
+✔ Backend powered by Convex
+✔ Modern UI with Expo components
+✔ Works on Android & iOS
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🛠 Tech Stack
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+| Layer        | Technology                              |
+| ------------ | --------------------------------------- |
+| Mobile App   | React Native + Expo                     |
+| Backend / DB | Convex                                  |
+| Component UI | Custom + Expo UI                        |
+| Styling      | Custom Stylesheet + Gradient Background |
+| Language     | JavaScript                              |
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 📸 Screenshots
+### Home
+![alt text](image.png)
+### Edit Todo
+![alt text](img-1.jpg)
+### Settings
+![alt text](img-2.jpg)
 
-```bash
-npm run reset-project
+
+---
+
+## 📡 Convex Setup
+
+1️⃣ Install Convex CLI:
+
+```sh
+npm install convex
+npx convex dev
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2️⃣ Deploy backend:
 
-## Learn more
+```sh
+npx convex deploy
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+3️⃣ Update `convex/_generated/api` import in your project
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## ▶️ Run the App Locally
 
-Join our community of developers creating universal apps.
+1️⃣ Clone the repository
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```sh
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+```
+
+2️⃣ Install dependencies
+
+```sh
+npm install
+```
+
+3️⃣ Start Expo development server
+
+```sh
+expo start
+```
+
+4️⃣ Use Expo Go to scan QR code on mobile (Android/iOS)
+
+---
+
+## 📦 Build APK/AAB (EAS)
+
+```sh
+eas build -p android
+```
+
+For iOS:
+
+```sh
+eas build -p ios
+```
+
+---
+
+## 📁 Folder Structure
+
+```
+RN-TODO/
+│── app/ or src/
+│   ├── components/
+│   ├── hooks/
+│   ├── screens/
+│   └── ...
+│── convex/
+│── assets/
+│── app.json / app.config.js
+│── package.json
+│── README.md
+```
+
+---
+
+## 🎯 Future Enhancements
+
+* User authentication
+* Completed todos section
+* Push notifications
+* Filtering & categories
+* Offline support with sync
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome!
+For major changes, please open an issue first to discuss what you would like to improve.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 🧑‍💻 Author
+
+👤 **Your Name**
+🔗 GitHub: [https://github.com/your-username](https://github.com/your-username)
+📧 Contact: *your email*
+
+---
+
+If you'd like, I can:
+
+✨ Add badges (Expo, Convex, React Native)
+📸 Create UI screenshots section once you provide images
+📝 Add deployment instructions for Play Store
+🎨 Add a logo & improved branding
+
+Would you like me to customize this with your **project name, screenshots, and GitHub URL**?
