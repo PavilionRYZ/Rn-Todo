@@ -144,16 +144,8 @@ This project is licensed under the MIT License.
 ## 🧑‍💻 Author
 
 👤 **Your Name**
-🔗 GitHub: [https://github.com/your-username](https://github.com/your-username)
-📧 Contact: *your email*
+🔗 GitHub: [PavilionRYZ](https://github.com/PavilionRYZ)
+📧 Contact: *subhrasundarsinha21@gmail.com*
 
 ---
 
-If you'd like, I can:
-
-✨ Add badges (Expo, Convex, React Native)
-📸 Create UI screenshots section once you provide images
-📝 Add deployment instructions for Play Store
-🎨 Add a logo & improved branding
-
-Would you like me to customize this with your **project name, screenshots, and GitHub URL**?
